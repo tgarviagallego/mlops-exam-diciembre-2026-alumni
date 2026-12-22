@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: mlops-exam-web
-        image: mlops-exam-web
+        image: gcr.io/ingenieria-modelos/mlops-exam-web
         ports:
         - containerPort: 8501
         env:
