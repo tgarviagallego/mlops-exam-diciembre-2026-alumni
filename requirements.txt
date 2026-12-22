@@ -7,5 +7,7 @@ Flask
 streamlit
 pyarrow==14.0.1
 gunicorn==22.0.0
-setuptools==78.1.1
+setuptools
 prometheus_client
+wheel==0.46.2
+jaraco.context==6.1.0
