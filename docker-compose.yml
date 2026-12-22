@@ -12,7 +12,7 @@ services:
     ports:
       - "8501:8501"
     environment:
-      - API_URL="http://mlops-api:5500/predict"
+      - API_URL=http://mlops-api:5500/predict
     depends_on:
       - mlops-api
     restart: always
